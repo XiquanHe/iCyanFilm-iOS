@@ -29,7 +29,7 @@ WIFI = [APP/"cpp/nikon_wifi", APP/"cpp/camera_wifi"]
 FILES += [HERE/"Engine/FilmBridge.cpp", *(path.with_suffix(".cpp") for path in WIFI)]
 RESOURCES = [ICONS, ASSETS/"demo.jpg", ASSETS/"releases.json", *IMAGES, *FILMS, *FONT_FILES, *sorted(ASSETS.glob("*.txt"))]
 CAMERA = HERE.parent/"third_party/camera"
-RESOURCES += [CAMERA/"LICENSE-httplib.txt", CAMERA/"LICENSE-json.txt"]
+RESOURCES += [HERE.parent/"LICENSE.txt", CAMERA/"LICENSE-httplib.txt", CAMERA/"LICENSE-json.txt"]
 HEADERS = [HERE / "Engine/FilmBridge.h", *(path.with_suffix(".h") for path in WIFI)]
 assert len(FILMS) == 72 and all(f.stat().st_size == 48**3 * 6 for f in FILMS)
 assert FONT_FILES and (APP/"cpp/process.cpp").is_file()

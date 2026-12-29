@@ -1,22 +1,17 @@
 iCyan Film
 © 2026 iCyan Film
 
-RAW decoding and development
-LibRaw 0.22.3, CDDL 1.0. The complete unmodified library source is supplied with the source bundle in third_party/LibRaw-0.22.3. Upstream source https://github.com/LibRaw/LibRaw/tree/0.22.3
+Source code · SPDX-License-Identifier: GPL-3.0-only
+https://github.com/XiquanHe/iCyanFilm-iOS
+iCyan Film is free software distributed under the GNU General Public License, version 3 only. It comes without warranty. See LICENSE.txt for the terms.
+The resources and libraries listed below retain their respective licenses.
 
-JPEG
-This software is based in part on the work of the Independent JPEG Group. libjpeg-turbo 3.1.2 • https://libjpeg-turbo.org
-
-On-device detection
-MediaPipe Tasks Vision 0.10.29, Apache 2.0, Google and The MediaPipe Authors.
-Face Landmarker and Pose Landmarker Lite models distributed by Google, float16 v1.
-https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/1/face_landmarker.task
-https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_lite/float16/1/pose_landmarker_lite.task
+The iOS app uses Apple Core Image for RAW development and Apple Vision for portrait detection. For the camera client libraries, see camera-licenses.txt.
 
 Films
-48 profiles resampled from RawTherapee Film Simulation Collection by Pat David, Pavlov Dmitry, Michael Ezra et al. Original and derived LUT data CC BY-SA 4.0.
+film1.lut through film48.lut: 48 profiles resampled from RawTherapee Film Simulation Collection by Pat David, Pavlov Dmitry, Michael Ezra et al. Original and derived LUT data CC BY-SA 4.0.
 https://creativecommons.org/licenses/by-sa/4.0/
-24 sRGB approximations built from peva3 Emulsion Presets, MIT. https://github.com/peva3/EmulsionPresets
+film51.lut through film74.lut: 24 sRGB approximations built from peva3 Emulsion Presets, MIT. https://github.com/peva3/EmulsionPresets
 Four Luma disposable camera interpretations use these film tables with extra adjustments. They are unofficial approximations. Film names describe intended looks. No affiliation with camera or film manufacturers.
 
 Sample photograph
@@ -24,20 +19,9 @@ Portrait of Woman Posing on the Beach at Sunset, Eva Navarro, cropped demo from 
 https://www.pexels.com/photo/33500881/
 https://www.pexels.com/license/
 
-Icons
-Lucide 0.468.0, converted to Android vectors.
-https://lucide.dev
-
-Local masks · Google MediaPipe Selfie Multiclass 256, float32 v1
-https://ai.google.dev/edge/mediapipe/solutions/vision/image_segmenter
-Google DeepLabV3+ MobileNetEdgeTPUV2-M ADE20K, unmodified quantized TFLite model
-https://storage.googleapis.com/tf_model_garden/models/edgetpu/checkpoint_and_tflite/vision/segmentation-edgetpu/tflite/fused_argmax/deeplabv3plus_mobilenet_edgetpuv2_m_ade20k_32.tflite
-https://github.com/tensorflow/models/tree/master/official/projects/edgetpu/vision
-Google LiteRT 1.4.1 · Apache 2.0
-
 Adaptive borders · adapted from AfterFrame built-in templates (MIT, Yi Wang)
 https://github.com/YIWANG3/AfterFrame/tree/f5a7a7b152eef7ec3edc01e420ff6ad7c3acd1b3/apps/desktop/src/components/editor
-Original layout ratios and colors retained. Text layout adapted for Android Canvas without vendor logos.
+Original layout ratios and colors retained. Text layout adapted without vendor logos.
 
 AfterFrame blur-card and palette-card margins adapted for photo-based backgrounds.
 Additional perforation, aurora, instant and postcard designs by iCyan Film.
@@ -56,7 +40,3 @@ Playfair Display · https://github.com/google/fonts/tree/main/ofl/playfairdispla
 ZCOOL QingKe HuangYou · https://github.com/google/fonts/tree/main/ofl/zcoolqingkehuangyou
 ZCOOL XiaoWei · https://github.com/google/fonts/tree/main/ofl/zcoolxiaowei
 Zhi Mang Xing · https://github.com/google/fonts/tree/main/ofl/zhimangxing
-
-Offline QR codes on Android
-ZXing Core 3.5.3, The ZXing Authors, Apache License 2.0.
-https://github.com/zxing/zxing

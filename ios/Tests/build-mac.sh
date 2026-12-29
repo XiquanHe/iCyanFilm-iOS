@@ -25,7 +25,7 @@ cat > "$a/Contents/Info.plist" <<'XML'
 <key>NSPhotoLibraryAddUsageDescription</key><string>将你导出的成片添加至相册。</string>
 </dict></plist>
 XML
-cp ../third_party/camera/LICENSE-*.txt ../app/src/main/assets/{film*.lut,fonts/*.ttf,*.txt,demo.jpg,releases.json} ../app/src/main/res/drawable-nodpi/wanderer_*.png "$a/Contents/Resources/"
+cp ../LICENSE.txt ../third_party/camera/LICENSE-*.txt ../app/src/main/assets/{film*.lut,fonts/*.ttf,*.txt,demo.jpg,releases.json} ../app/src/main/res/drawable-nodpi/wanderer_*.png "$a/Contents/Resources/"
 clang++ -std=c++17 -O3 -mmacosx-version-min=13.0 -c Engine/FilmBridge.cpp -o ../.tools/apple/film.o
 clang++ -std=c++17 -O3 -mmacosx-version-min=13.0 -c ../app/src/main/cpp/nikon_wifi.cpp -o ../.tools/apple/nikon_wifi.o
 clang++ -std=c++17 -O3 -mmacosx-version-min=13.0 -c ../app/src/main/cpp/camera_wifi.cpp -o ../.tools/apple/camera_wifi.o
