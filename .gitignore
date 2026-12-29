@@ -1,0 +1,28 @@
+# Xcode and macOS
+.DS_Store
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+*.xcarchive/
+*.ipa
+*.dSYM/
+*.dSYM.zip
+*.app/
+.swiftpm/
+.build/
+.tools/
+__pycache__/
+*.pyc
+
+# Local signing and provisioning
+*.mobileprovision
+*.provisionprofile
+*.p12
+*.p8
+*.cer
+*.pem
+*.key
+*.local.xcconfig
+.env
+.env.*

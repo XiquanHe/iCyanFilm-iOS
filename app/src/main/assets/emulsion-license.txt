@@ -1,0 +1,47 @@
+MIT License
+
+Copyright (c) 2026 peva3
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Converted to Luma Film sRGB approximations using selected XMP parameters.
+https://raw.githubusercontent.com/peva3/EmulsionPresets/4312c978a3331ed69f87fd47c98a9c2a3caa2d26/Presets/Creative/Disposable%20Camera%20Flash.xmp
+https://raw.githubusercontent.com/peva3/EmulsionPresets/4312c978a3331ed69f87fd47c98a9c2a3caa2d26/Presets/Color-Negative/Fuji%20Superia%20X-TRA%20400.xmp
+https://raw.githubusercontent.com/peva3/EmulsionPresets/4312c978a3331ed69f87fd47c98a9c2a3caa2d26/Presets/Color-Negative/Fujicolor%20C200.xmp
+https://raw.githubusercontent.com/peva3/EmulsionPresets/4312c978a3331ed69f87fd47c98a9c2a3caa2d26/Presets/Color-Negative/Fujifilm%20Classic%20Chrome.xmp
+https://raw.githubusercontent.com/peva3/EmulsionPresets/4312c978a3331ed69f87fd47c98a9c2a3caa2d26/Presets/Color-Negative/Fujifilm%20Classic%20Negative.xmp
+https://raw.githubusercontent.com/peva3/EmulsionPresets/4312c978a3331ed69f87fd47c98a9c2a3caa2d26/Presets/Color-Negative/Fuji%20Natura%201600.xmp
+https://raw.githubusercontent.com/peva3/EmulsionPresets/4312c978a3331ed69f87fd47c98a9c2a3caa2d26/Presets/Color-Negative/Fujifilm-Eterna.xmp
+https://raw.githubusercontent.com/peva3/EmulsionPresets/4312c978a3331ed69f87fd47c98a9c2a3caa2d26/Presets/Color-Negative/Fujifilm-Nostalgic-Negative.xmp
+https://raw.githubusercontent.com/peva3/EmulsionPresets/4312c978a3331ed69f87fd47c98a9c2a3caa2d26/Presets/Color-Negative/Kodak%20Gold%20200.xmp
+https://raw.githubusercontent.com/peva3/EmulsionPresets/4312c978a3331ed69f87fd47c98a9c2a3caa2d26/Presets/Color-Negative/Kodak%20ColorPlus%20200.xmp
+https://raw.githubusercontent.com/peva3/EmulsionPresets/4312c978a3331ed69f87fd47c98a9c2a3caa2d26/Presets/Color-Negative/Kodak%20Ultramax%20400.xmp
+https://raw.githubusercontent.com/peva3/EmulsionPresets/4312c978a3331ed69f87fd47c98a9c2a3caa2d26/Presets/Color-Negative/Kodak%20Pro%20Image%20100.xmp
+https://raw.githubusercontent.com/peva3/EmulsionPresets/4312c978a3331ed69f87fd47c98a9c2a3caa2d26/Presets/Color-Negative/Kodak%20Vision3%20250D.xmp
+https://raw.githubusercontent.com/peva3/EmulsionPresets/4312c978a3331ed69f87fd47c98a9c2a3caa2d26/Presets/Color-Negative/Kodak%20Vision3%20500T.xmp
+https://raw.githubusercontent.com/peva3/EmulsionPresets/4312c978a3331ed69f87fd47c98a9c2a3caa2d26/Presets/Color-Negative/Kodak%20Vision3%2050D.xmp
+https://raw.githubusercontent.com/peva3/EmulsionPresets/4312c978a3331ed69f87fd47c98a9c2a3caa2d26/Presets/Creative/Cinestill%20800T.xmp
+https://raw.githubusercontent.com/peva3/EmulsionPresets/4312c978a3331ed69f87fd47c98a9c2a3caa2d26/Presets/Alternative-Process/Lomo%20LC-A.xmp
+https://raw.githubusercontent.com/peva3/EmulsionPresets/4312c978a3331ed69f87fd47c98a9c2a3caa2d26/Presets/Creative/Y2K%20Flash%20Digicam.xmp
+https://raw.githubusercontent.com/peva3/EmulsionPresets/4312c978a3331ed69f87fd47c98a9c2a3caa2d26/Presets/Color-Negative/Lomochrome%20Purple.xmp
+https://raw.githubusercontent.com/peva3/EmulsionPresets/4312c978a3331ed69f87fd47c98a9c2a3caa2d26/Presets/Creative/Lomography-Metropolis.xmp
+https://raw.githubusercontent.com/peva3/EmulsionPresets/4312c978a3331ed69f87fd47c98a9c2a3caa2d26/Presets/Color-Negative/Fuji%20100%20Industrial.xmp
+https://raw.githubusercontent.com/peva3/EmulsionPresets/4312c978a3331ed69f87fd47c98a9c2a3caa2d26/Presets/Color-Negative/Fujicolor%20Superia%20Premium%20400.xmp
+https://raw.githubusercontent.com/peva3/EmulsionPresets/4312c978a3331ed69f87fd47c98a9c2a3caa2d26/Presets/Color-Negative/Kodak%20Gold%20200%20Expired%2010yr.xmp
+https://raw.githubusercontent.com/peva3/EmulsionPresets/4312c978a3331ed69f87fd47c98a9c2a3caa2d26/Presets/Creative/Fujifilm-Eterna-Bleach-Bypass.xmp

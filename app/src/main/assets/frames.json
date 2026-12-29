@@ -1,0 +1,181 @@
+[
+  {
+    "id": "bar-full",
+    "pad": {
+      "bottom": 0.138
+    },
+    "bg": {
+      "type": "solid",
+      "color": "#ffffff"
+    }
+  },
+  {
+    "id": "bar-dark",
+    "pad": {
+      "bottom": 0.122
+    },
+    "bg": {
+      "type": "solid",
+      "color": "#0c0c0c"
+    }
+  },
+  {
+    "id": "gallery-split",
+    "pad": {
+      "top": 0.05,
+      "left": 0.05,
+      "right": 0.05,
+      "bottom": 0.12
+    },
+    "bg": {
+      "type": "solid",
+      "color": "#ffffff"
+    }
+  },
+  {
+    "id": "border-stack",
+    "pad": {
+      "top": 0.045,
+      "left": 0.045,
+      "right": 0.045,
+      "bottom": 0.19
+    },
+    "bg": {
+      "type": "solid",
+      "color": "#ffffff"
+    }
+  },
+  {
+    "id": "margin-tb",
+    "pad": {
+      "top": 0.09,
+      "left": 0.05,
+      "right": 0.05,
+      "bottom": 0.09
+    },
+    "bg": {
+      "type": "solid",
+      "color": "#ffffff"
+    }
+  },
+  {
+    "id": "vbar-right",
+    "pad": {
+      "right": 0.12
+    },
+    "bg": {
+      "type": "solid",
+      "color": "#ffffff"
+    }
+  },
+  {
+    "id": "border-inner-white",
+    "pad": {
+      "top": 0.075,
+      "right": 0.075,
+      "bottom": 0.18,
+      "left": 0.075
+    },
+    "bg": {
+      "type": "solid",
+      "color": "#ffffff"
+    },
+    "photo": {
+      "radius": 0,
+      "shadow": 0,
+      "innerBorderWidth": 22
+    }
+  },
+  {
+    "id": "text-margin",
+    "pad": {
+      "top": 0.05,
+      "left": 0.05,
+      "right": 0.05,
+      "bottom": 0.12
+    },
+    "bg": {
+      "type": "solid",
+      "color": "#ffffff"
+    }
+  },
+  {
+    "id": "blur-card",
+    "pad": {
+      "top": 0.055,
+      "left": 0.055,
+      "right": 0.055,
+      "bottom": 0.15
+    },
+    "bg": {
+      "mode": "blur",
+      "blur": 60,
+      "color": "#15171b"
+    }
+  },
+  {
+    "id": "palette-card",
+    "pad": {
+      "top": 0.055,
+      "left": 0.055,
+      "right": 0.055,
+      "bottom": 0.14
+    },
+    "bg": {
+      "mode": "palette",
+      "color": "#ece8de"
+    }
+  },
+  {
+    "id": "film-strip",
+    "pad": {
+      "top": 0.093,
+      "left": 0.054,
+      "right": 0.054,
+      "bottom": 0.093
+    },
+    "bg": {
+      "type": "film-strip",
+      "color": "#221f1c"
+    }
+  },
+  {
+    "id": "aurora",
+    "pad": {
+      "top": 0.082,
+      "left": 0.082,
+      "right": 0.082,
+      "bottom": 0.122
+    },
+    "bg": {
+      "type": "aurora",
+      "color": "#cce8ea"
+    }
+  },
+  {
+    "id": "instant",
+    "pad": {
+      "top": 0.046,
+      "left": 0.042,
+      "right": 0.042,
+      "bottom": 0.178
+    },
+    "bg": {
+      "type": "instant",
+      "color": "#f5e8d7"
+    }
+  },
+  {
+    "id": "postcard",
+    "pad": {
+      "top": 0.072,
+      "left": 0.072,
+      "right": 0.072,
+      "bottom": 0.146
+    },
+    "bg": {
+      "type": "postcard",
+      "color": "#f2ebdd"
+    }
+  }
+]
